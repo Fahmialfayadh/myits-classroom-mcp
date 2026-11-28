@@ -236,8 +236,8 @@ Urutan pembacaan cookie oleh server: `_SESSION_OVERRIDE` (hasil `set_session`) â
   "mcp": {
     "myits-classroom": {
       "type": "local",
-      "command": ["/home/fahmialfayadh/myits-classroom-mcp/.venv/bin/python",
-                  "/home/fahmialfayadh/myits-classroom-mcp/server.py"]
+      "command": ["/path/to/myits-classroom-mcp/.venv/bin/python",
+                  "/path/to/myits-classroom-mcp/server.py"]
     }
   }
 }
@@ -250,7 +250,7 @@ Urutan pembacaan cookie oleh server: `_SESSION_OVERRIDE` (hasil `set_session`) â
   "mcpServers": {
     "myits-classroom": {
       "command": "/home/fahmialfayadh/myits-classroom-mcp/.venv/bin/python",
-      "args": ["/home/fahmialfayadh/myits-classroom-mcp/server.py"]
+      "args": ["/path/to/myits-classroom-mcp/server.py"]
     }
   }
 }
@@ -263,7 +263,7 @@ cd ~/myits-classroom-mcp
 uv run python server.py        # stdio mode (untuk client MCP)
 ```
 
-Uji cepat tanpa client MCP:
+smoke test tanpa client MCP:
 
 ```bash
 uv run python -c "
