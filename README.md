@@ -103,7 +103,6 @@ Resource view (`/mod/resource/view.php?id=<cmid>`) me-redirect 303 ke `pluginfil
 ### 2.6 Ringkasan Alur
 
 ```mermaid
-
 graph LR
     Client["<b>MCP Client</b><br/>(Claude / opencode)"]
 
